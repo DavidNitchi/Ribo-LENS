@@ -1,0 +1,30 @@
+# Direct Python dependencies for Ribo-LENS.
+#
+# Versions are pinned to the `bindingSiteEnv` conda environment used for all
+# experiments in the paper. This is a curated list of the packages the code in
+# this repository imports directly; transitive dependencies (networkx,
+# biopython, forgi, the CUDA runtime wheels, etc.) are resolved automatically
+# by pip / conda and are intentionally not listed here.
+#
+# Note on torch / torch-geometric: install a build matching your platform
+# (CPU or a specific CUDA version). See https://pytorch.org and
+# https://pytorch-geometric.readthedocs.io for platform-specific instructions.
+
+# --- core model + training (src/) ---
+torch==2.7.1
+torch-geometric==2.6.1
+torcheval==0.0.7
+scikit-learn==1.7.0
+numpy==1.26.4
+
+# --- dataset loading ---
+# rnaglib is required to unpickle the RNADataset objects saved in
+# data/dataloaders/*.pt, even though the scripts do not import it directly.
+rnaglib==3.4.8
+
+# --- figures + analysis (plotting/) ---
+matplotlib==3.10.3
+seaborn==0.13.2
+pandas==2.3.1
+scipy==1.15.2
+adjustText==1.3.0

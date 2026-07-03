@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+build/
+dist/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- Data + model checkpoints (distributed via Zenodo, not GitHub) ---
+# The full data/ folder (dataloaders, datasets, model_ckpts) is packaged as
+# data.zip and hosted on Zenodo; users download and unzip it at the repo root.
+/data/
+/data.zip
+
+# --- Generated experiment outputs ---
+# Training/eval runs (run_ranking_training.py writes summaries + checkpoints here)
+/sweep_bce_ranking/
+/train_bce_sweep/
+# Figures produced by the plotting/ scripts (both output conventions)
+/figures/
+/plotting/figures/
+
