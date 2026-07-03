@@ -7,10 +7,6 @@ greedily coarsens the RNA graph toward compact, contiguous binding sites. This
 repository contains the code, datasets, and trained model checkpoints used in
 the paper.
 
-> **Note:** This README documents the released artifact. The Zenodo archive with
-> the data and checkpoints is referenced as `<ZENODO_URL>` / DOI `<ZENODO_DOI>` —
-> replace these placeholders once the record is published.
-
 ## Repository structure
 
 ```
@@ -58,14 +54,14 @@ dependencies resolve automatically. Two notes:
 
 ## Data & checkpoints
 
-The `data/` folder is distributed as a single `data.zip` on Zenodo (it is too
-large / not appropriate for git). Download it and unzip **at the repository
+The `data/` folder is distributed as a single `data.tar.gz` on Zenodo (it is too
+large / not appropriate for git). Download it and extract **at the repository
 root**:
 
 ```bash
 # from the Ribo-LENS/ directory
-curl -L -o data.zip <ZENODO_URL>      # or download data.zip manually
-unzip data.zip                        # creates data/{dataloaders,datasets,model_ckpts}
+curl -L -o data.tar.gz https://doi.org/10.5281/zenodo.21181262   # or download data.tar.gz manually
+tar -xzf data.tar.gz                  # creates data/{dataloaders,datasets,model_ckpts}
 ```
 
 After unzipping you should have:
@@ -182,11 +178,3 @@ Notes:
 ## License
 
 Released under the MIT License — see [`LICENSE`](LICENSE).
-
-## Citation
-
-If you use Ribo-LENS, please cite:
-
-```bibtex
-<CITATION_BIBTEX>
-```

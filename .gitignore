@@ -13,8 +13,9 @@ dist/
 
 # --- Data + model checkpoints (distributed via Zenodo, not GitHub) ---
 # The full data/ folder (dataloaders, datasets, model_ckpts) is packaged as
-# data.zip and hosted on Zenodo; users download and unzip it at the repo root.
+# data.tar.gz and hosted on Zenodo; users download and extract it at the repo root.
 /data/
+/data.tar.gz
 /data.zip
 
 # --- Generated experiment outputs ---
